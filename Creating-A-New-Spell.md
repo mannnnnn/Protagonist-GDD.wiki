@@ -17,7 +17,7 @@ There are four main steps in creating a spell for Protagonist.
 5. Add to game **(CODE)**
 ***
 
-### 1. Check feasibility
+### 1. Check feasibility (PLANNING)
 When adding a new spell, it is important to go over the constraints in place for adding an additional spell. Make a list beforehand of the following information:
 
 * ALL LETTERS USED:
@@ -36,4 +36,23 @@ ARTEMIS EXCLUSIVE - No nouns used, At least one 'R' in the letters used
 ATHENA EXCLUSIVE - No nouns used, At least one 'D' in the letters used
 
 HAES EXCLUSIVE - Nouns used
+
+***
+
+### 2. Determine Effect
+Next up, you should decide what this attack is going to actually do. The most common spells deal an increased amount of damage to the opponent, but some have various elemental effects or harmless, fun animations/text. Determine what sort of spell you'd like to make from the following types:
+
+* Normal Spell: This spell format consists of the player casting multiple letters which form into a word, and then are thrown at an opponent. This deals damage on a modifier (x1.5, x2.0) and will do the same amount of damage to every type of opponent.
+
+Ex. SAD, CARD
+
+*Elemental Spell: The same as the normal spell except it has an elemental tag associated with it. This tag indicates a type for the spell and what it reacts with. These spells typically have an additional effect when thrown at an enemy or object with a corresponding type.
+
+Ex. CAT, ARC, SEAR, SEA
+
+The current elemental types planned as of 5/8/18 are: CAT, ENERGY, WATER, EARTH 
+
+*Custom Spell: These spells diviate from the norm in some way, and require custom code. Usually they activate various parts of the UI or have a randomized chance of activating some effect. Some of these spells trigger dialogue, and some have elemental tags.
+
+Ex. TEST, ACE, RAT
 
