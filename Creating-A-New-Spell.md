@@ -80,3 +80,20 @@ Ex.
 ![CAT frame sheet](https://media.discordapp.net/attachments/326827337758932995/394225543178092564/CAT_Attack_1.png?width=1163&height=1163)
 
 Any changes to the recommended canvas size are acceptable and encouraged, just remember to make a note of it for the programmer's sake. Otherwise, these sizes will be assumed. 
+
+***
+
+### 4. Creating Spellbook Entry
+Each spell has a corresponding entry in the spellbook giving a brief overview of what it does for the player's sake. These are all hand-drawn, but take very little time. The spellbook entry is a .png file to be overlaid across this template:
+
+![](https://sites.google.com/site/fightyourbrain/_/rsrc/1525801317129/photo-storage/entryTemplate.png)
+
+A small icon for the spell should be drawn in the box, and then the corresponding fields should be filled out with the spell name in English, in magic, and a brief description of what it does. Every entry must be written by hand. The resulting entry should look something like this:
+
+![CAT spell entry](https://sites.google.com/site/fightyourbrain/_/rsrc/1525801312258/photo-storage/catEntry.png)
+
+***
+
+### 4. Add to game
+
+-This process is currently being updated-
