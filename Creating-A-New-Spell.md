@@ -56,3 +56,27 @@ The current elemental types planned as of 5/8/18 are: CAT, ENERGY, WATER, EARTH
 
 Ex. TEST, ACE, RAT
 
+***
+
+### 3. Create animation sprites
+Once you've laid the groundwork for what the spell is going to be, it's time to create the art. The main part you'll need to make is a pixel animation with around 10 or more frames. The software used to make most of the spells in-game currently is [Piskel](https://www.piskelapp.com/), which is a browser pixel editor. 
+
+For Ranged attacks:
+If you want your animation to throwing an object that the player can aim, use a 100x100px canvas. Throwable attack animations show several of the magical letters squishing together into an object that then flies at the enemy. For these animations, there must be a loopable set of frames at the end of the animation. This is so there's a bit of padtime for throwing the object long distances. Also of note, a lot of the animations in this category are spheres. Once you are done with the animation, save a .gif for reference, and store a .png of the frames in the Protagonist Drive
+
+Ex. 
+![SEAR frame sheet](https://media.discordapp.net/attachments/326827337758932995/394238432827932682/SEAR_Spell_Glow.png?width=1163&height=1163)
+
+For Melee attacks:
+Very similar to ranged attacks, except no looping animation needed for the ending. These attacks will happen on mouse click on the same location as the mouse.
+
+Ex.
+![TEAR frame sheet](https://media.discordapp.net/attachments/326827337758932995/394244739680960532/TEAR_Spell_1.png?width=540&height=540)
+
+For AoE attacks:
+These attacks affect everything onscreen, and as such are not aimable. The animation will play in the center of the screen regardless of where it is cast, and as such there is no need for loopable frames. AoE attacks should be drawn on a 300x300px canvas.
+
+Ex.
+![CAT frame sheet](https://media.discordapp.net/attachments/326827337758932995/394225543178092564/CAT_Attack_1.png?width=1163&height=1163)
+
+Any changes to the recommended canvas size are acceptable and encouraged, just remember to make a note of it for the programmer's sake. Otherwise, these sizes will be assumed. 
