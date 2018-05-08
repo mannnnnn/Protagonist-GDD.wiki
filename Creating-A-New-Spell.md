@@ -46,13 +46,13 @@ Next up, you should decide what this attack is going to actually do. The most co
 
 Ex. SAD, CARD
 
-*Elemental Spell: The same as the normal spell except it has an elemental tag associated with it. This tag indicates a type for the spell and what it reacts with. These spells typically have an additional effect when thrown at an enemy or object with a corresponding type.
+* Elemental Spell: The same as the normal spell except it has an elemental tag associated with it. This tag indicates a type for the spell and what it reacts with. These spells typically have an additional effect when thrown at an enemy or object with a corresponding type.
 
 Ex. CAT, ARC, SEAR, SEA
 
 The current elemental types planned as of 5/8/18 are: CAT, ENERGY, WATER, EARTH 
 
-*Custom Spell: These spells diviate from the norm in some way, and require custom code. Usually they activate various parts of the UI or have a randomized chance of activating some effect. Some of these spells trigger dialogue, and some have elemental tags.
+* Custom Spell: These spells diviate from the norm in some way, and require custom code. Usually they activate various parts of the UI or have a randomized chance of activating some effect. Some of these spells trigger dialogue, and some have elemental tags.
 
 Ex. TEST, ACE, RAT
 
