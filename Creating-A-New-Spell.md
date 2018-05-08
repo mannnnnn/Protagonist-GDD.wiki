@@ -6,13 +6,13 @@
 
 There are four main steps in creating a spell for Protagonist.
 
-1. Check feasibility **(PLANNING)**
+1. [Check feasibility](https://github.com/mannnnnn/protagonist/wiki/Creating-A-New-Spell#1-check-feasibility-planning) **(PLANNING)**
 
-2. Determine effect **(PLANNING)**
+2. [Determine effect](https://github.com/mannnnnn/protagonist/wiki/Creating-A-New-Spell#2-determine-effect) **(PLANNING)**
 
-3. Create animation sprites **(ART)**
+3. [Create animation sprites](https://github.com/mannnnnn/protagonist/wiki/Creating-A-New-Spell#3-create-animation-sprites) **(ART)**
 
-4. Create spellbook entry **(ART)**
+4. [Create spellbook entry](https://github.com/mannnnnn/protagonist/wiki/Creating-A-New-Spell#4-creating-spellbook-entry) **(ART)**
 
 5. Add to game **(CODE)**
 ***
